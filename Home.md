@@ -27,3 +27,5 @@ data <- read_sas('filepath/filename.sas7bdat') %>%
         mutate_each(funs(as.character)) %>% 
         mutate_each(funs(replace(., is.na(.),'')))
 ```
+
+Navigate to individual widgets in the sidebar for further details about data specifications.
