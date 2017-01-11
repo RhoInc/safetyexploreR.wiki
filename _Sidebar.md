@@ -1,6 +1,4 @@
-[**Home**](Home)
-
-[**Installation**](Installation)
+[**Home**](Home) 
 
 <br>
 **Safety Explorer Widgets**
