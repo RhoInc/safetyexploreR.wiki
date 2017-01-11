@@ -20,4 +20,4 @@ library(safetyexploreR)
 aeTimelines()
 ```
 
-## Note that the AE Timeline can be used within Shiny applications using the available output and render functions.
+### Note that the AE Timeline can be used within Shiny applications using the available output and render functions.
