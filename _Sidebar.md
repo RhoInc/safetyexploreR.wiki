@@ -7,9 +7,9 @@
 
 [AE Timelines](AE-Timelines)
 
-[AE Histogram](AE-Histogram)
+[Safety Histogram](Safety-Histogram)
 
-[AE Outlier Explorer](AE-Outlier-Explorer)
+[Safety Outlier Explorer](Safety-Outlier-Explorer)
 
 [Safety Results Over Time](Safety-Results-Over-Time)
 
