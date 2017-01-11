@@ -12,15 +12,16 @@ devtools::install_github('RhoInc/safetyexploreR')
 
 # Data.frame requirements
 
-In order for the widgets to render properly, you must recode R's default for missing values (`NA`).  If you are importing a CSV this can be achieved with the following code:
+In order for the widgets to render properly, you must recode R's default for missing values: `NA`.  If you are importing a CSV this can be achieved with the following code:
 
 ```r
-read.csv('filepath/filename.csv', na.strings='')
+data <- read.csv('filepath/filename.csv', na.strings='')
 ```
 
 If you are importing a SAS dataset into R, you may find the following code useful:
 
 ```r
-library(haven)
-
+library(tidyverse)
+data <- read_sas('filepath/filename.sas7bdat')
+data <- data %>% mutate_each(funs(as.character)) %>% mutate_each(funs(replace(., is.na(.),'')))
 ```
