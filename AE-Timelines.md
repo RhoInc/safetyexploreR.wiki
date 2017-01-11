@@ -17,5 +17,5 @@ Function accepts a data frame containing the adverse events data.  Required colu
 
 ```
 library(safetyexploreR)
-aeExplorer()
+aeTimelines()
 ```
