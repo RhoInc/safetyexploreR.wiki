@@ -9,4 +9,6 @@
 
 [AE Timelines](AE-Timelines)
 
- 
+[AE Histogram](AE-Histogram)
+
+[AE Outlier Explorer](AE-Outlier-Explorer)
