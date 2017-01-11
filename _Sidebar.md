@@ -5,14 +5,8 @@
 <br>
 **Safety Explorer Widgets**
 
-[Webcharts API](Webcharts-API)
+[AE Explorer](AE Explorer)
 
-[Chart Configuration](Chart-Configuration)
+[AE Timelines](AE Timelines)
 
-[Object Lifecycle](Webcharts-Life-Cycle)
-
-[Chart Object](Chart)
-
-[Table Object](Table)
-
-[Controls Object](Controls)
+ 
