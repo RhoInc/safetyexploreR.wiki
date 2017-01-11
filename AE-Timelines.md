@@ -13,9 +13,11 @@ Function accepts a data frame containing the adverse events data.  Required colu
 - `AESEV` (adverse event severity)
 - `AEREL` (adverse event relatedness to treatment)
 
-### To render the AE Explorer:
+### To render the AE Timeline:
 
 ```
 library(safetyexploreR)
 aeTimelines()
 ```
+
+## Note that the AE Timeline can be used within Shiny applications using the available output and render functions.
