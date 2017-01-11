@@ -9,3 +9,4 @@ safetyexploreR is still in development.  The development version of this package
 ```r
 devtools::install_github('RhoInc/safetyexploreR')
 ```
+
