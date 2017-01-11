@@ -22,6 +22,7 @@ If you are importing a SAS dataset into R, you may find the following code usefu
 
 ```r
 library(tidyverse)
+
 data <- read_sas('filepath/filename.sas7bdat') %>% 
         mutate_each(funs(as.character)) %>% 
         mutate_each(funs(replace(., is.na(.),'')))
