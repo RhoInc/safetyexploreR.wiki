@@ -7,10 +7,8 @@ Function accepts a data frame containing the labs and vital signs events data.  
 - `USUBJID` (unique subject ID)
 - `VISITN` (timing of collection)
 - `TEST` (name of measure)
-- `STRESN` (value of measure),
+- `STRESN` (value of measure)
 - `STRESU` (unit of measure)
-- `SEX` (participant sex)
-- `RACE` (participant race)
 
 ### To render the Safety Histogram:
 
