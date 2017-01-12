@@ -28,7 +28,31 @@ data <- read_sas('filepath/filename.sas7bdat') %>%
         mutate_each(funs(replace(., is.na(.),'')))
 ```
 
-Additional specifications for the data, including required variables and variable names, are found under each widget in the sidebar.
+## Requirements for Adverse Events Explorer and Timeline
+
+The adverse events widgets require a data.frame that contains the following variables:
+
+- `USUBJID` (unique subject ID)
+- `AESEQ` (unique sequence ID for each AE)
+- `AEBODSYS` (higher-level term)
+- `AEDECOD` (lower-level term) 
+- `AETERM` (lower-level term)
+- `ARM` (treatment group)
+- `ASTDY` (Study day of adverse event start (integer)
+- `AENDY` (Study day of adverse event end (integer)
+- `AESEV` (adverse event severity)
+- `AEREL` (adverse event relatedness to treatment)
+
+## Requirements for Safety Histogram, Outlier Explorer, Results Over Time, and Shift Plot
+
+The other 4 safety widgets require a data.frame that contains the following variables:
+- `USUBJID` (unique subject ID)
+- `VISITN` (timing of collection)
+- `TEST` (name of measure)
+- `STRESN` (value of measure),
+- `STRESU` (unit of measure)
+- `SEX` (participant sex)
+- `RACE` (participant race)
 
 # Use
 
