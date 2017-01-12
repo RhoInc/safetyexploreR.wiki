@@ -12,7 +12,7 @@ devtools::install_github('RhoInc/safetyexploreR')
 
 # Data frame requirements
 
-In order for the widgets to render properly, you must recode R's default for missing values: `NA`.  If you are importing a CSV this can be achieved with the following code:
+In order for the widgets to render properly, you must recode R's default for missing values `NA` to an empty string.  If you are importing a CSV this can be achieved with the following code:
 
 ```r
 data <- read.csv('filepath/filename.csv', na.strings='')
@@ -58,4 +58,4 @@ The other 4 safety widgets require a data.frame that contains the following vari
 
 # Use
 
-SafetyexploreR widgets can be rendered directly within your [RStudio](https://www.rstudio.com) desktop application.  You can embed widgets within an [R Markdown](http://rmarkdown.rstudio.com/) report or a [Shiny[(https://shiny.rstudio.com) web application.
+SafetyexploreR widgets can be rendered directly within your [RStudio](https://www.rstudio.com) desktop application.  You can embed widgets within an [R Markdown](http://rmarkdown.rstudio.com/) report or a [Shiny](https://shiny.rstudio.com) web application.
