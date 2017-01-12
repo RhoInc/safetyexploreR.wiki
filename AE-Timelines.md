@@ -17,7 +17,7 @@ Function accepts a data frame containing the adverse events data.  Required colu
 
 ```
 library(safetyexploreR)
-aeTimelines()
+aeTimelines(data=data)
 ```
 
 ### Note that the AE Timeline can be used within Shiny applications using the available output and render functions.
