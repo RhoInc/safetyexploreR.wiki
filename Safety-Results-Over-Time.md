@@ -17,7 +17,7 @@ Optional columns include `STRNLO` (lower limit of normal values) and `STRNHI` (u
 
 ```
 library(safetyexploreR)
-safetyResultsOverTime()
+safetyResultsOverTime(data=data)
 ```
 
 ### Note that the Safety Results Over Time chart can be used within Shiny applications using the available output and render functions.
