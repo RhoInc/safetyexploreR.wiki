@@ -14,7 +14,7 @@ Function accepts a data frame containing the labs and vital signs events data.  
 
 ```
 library(safetyexploreR)
-safetyHistogram()
+safetyHistogram(data=data)
 ```
 
 ### Note that the Safety Histogram can be used within Shiny applications using the available output and render functions.
