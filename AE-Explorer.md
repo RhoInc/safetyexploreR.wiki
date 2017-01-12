@@ -13,7 +13,7 @@ Function accepts a data frame containing the adverse events data.  Required colu
 
 ```
 library(safetyexploreR)
-aeExplorer()
+aeExplorer(data=data)
 ```
 
 ### Note that the AE Explorer can be used within Shiny applications using the available output and render functions.
