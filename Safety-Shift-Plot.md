@@ -13,7 +13,7 @@ Function accepts a data frame containing the labs and vital signs events data.  
 
 ```
 library(safetyexploreR)
-safetyShiftPlot()
+safetyShiftPlot(data=data)
 ```
 
 ### Note that the Safety Shift Plot chart can be used within Shiny applications using the available output and render functions.
