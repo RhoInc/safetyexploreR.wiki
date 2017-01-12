@@ -48,6 +48,8 @@ The adverse events widgets require a data.frame that contains the following vari
 The other 4 safety widgets require a data.frame that contains the following variables:
 - `USUBJID` (unique subject ID)
 - `VISITN` (timing of collection)
+- `VISIT` (timing of collection)
+- `DY` (timing of collection)
 - `TEST` (name of measure)
 - `STRESN` (value of measure),
 - `STRESU` (unit of measure)
