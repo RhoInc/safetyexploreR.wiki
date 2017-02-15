@@ -28,7 +28,7 @@ data <- read_sas('filepath/filename.sas7bdat') %>%
         mutate_each(funs(replace(., is.na(.),'')))
 ```
 
-## Requirements for Adverse Events Explorer and Timeline
+## Default requirements for Adverse Events Explorer and Timeline
 
 The adverse events widgets require a data.frame that contains the following variables:
 
@@ -43,7 +43,7 @@ The adverse events widgets require a data.frame that contains the following vari
 - `AESEV` (adverse event severity)
 - `AEREL` (adverse event relatedness to treatment)
 
-## Requirements for Safety Histogram, Outlier Explorer, Results Over Time, and Shift Plot
+## Default requirements for Safety Histogram, Outlier Explorer, Results Over Time, and Shift Plot
 
 The other 4 safety widgets require a data.frame that contains the following variables:
 - `USUBJID` (unique subject ID)
