@@ -59,3 +59,5 @@ The other 4 safety widgets require a data.frame that contains the following vari
 # Use
 
 SafetyexploreR widgets can be rendered directly within your [RStudio](https://www.rstudio.com) desktop application.  You can embed widgets within an [R Markdown](http://rmarkdown.rstudio.com/) report or a [Shiny](https://shiny.rstudio.com) web application.
+
+A demo Shiny app for the AE Table using aeExplorer() can be found [here](https://becca-krouse.shinyapps.io/aetableapp/).
