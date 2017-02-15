@@ -2,7 +2,7 @@
 
 ### Data Specifications
 
-Function accepts a data frame containing the adverse events data.  Default columns include: 
+Function accepts a data frame containing the adverse events data.  Required columns include: 
 
 - `USUBJID` (unique subject ID)
 - `AEBODSYS` (higher-level term)
