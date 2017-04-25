@@ -79,13 +79,9 @@ SafetyexploreR widgets can be rendered directly within your [RStudio](https://ww
 
 There are two Shiny apps included into the page that can be run locally with the following code:
 
-```r
-runAeTableApp()
-```
+```runAeTableApp()```
 
-```r
-runSafetyApp()
-```
+```runSafetyApp()```
 
 These apps are also hosted on shinyapps.io:
 
