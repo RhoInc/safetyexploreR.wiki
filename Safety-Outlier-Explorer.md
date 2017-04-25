@@ -1,6 +1,6 @@
 ## Create a Safety Outlier Explorer using R. Information about this widget and details of its build can be found on the Rho Safety Histogram [Github page](https://github.com/RhoInc/safety-outlier-explorer).
 
-### To render the Safety Outlier Explorer:
+### To render the Safety Outlier Explorer with default settings using the example data:
 
 ```
 library(safetyexploreR)
