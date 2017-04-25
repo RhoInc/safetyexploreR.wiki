@@ -6,7 +6,7 @@
 
 **safetyexploreR** is still in development.  The development version of this package can be installed using the following R code:
 
-```devtools::install_github('RhoInc/safetyexploreR')```
+```devtools::install_github('RhoInc/safetyexploreR', build_vignettes=TRUE)```
 
 # Data specifications
 
