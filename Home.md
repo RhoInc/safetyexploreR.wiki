@@ -55,7 +55,7 @@ Optional variables include:
 
 # Examples
 
-There are two built-in example datasets, \code{ADAE} and \code{ADBDS}.  Default charts can be rendered with the following code:
+There are two built-in example datasets, ```ADAE``` and ```ADBDS```.  Default charts can be rendered with the following code:
 
 ```aeExplorer(data=ADAE)```
 
