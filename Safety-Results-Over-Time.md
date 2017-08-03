@@ -1,4 +1,4 @@
-## Create a Safety Results Over Time chartusing R. Information about this widget and details of its build can be found on the Rho Safety Results Over Time [Github page](https://github.com/RhoInc/safety-results-over-time).
+## Create a Safety Results Over Time chart using R. Information about this widget and details of its build can be found on the Rho Safety Results Over Time [Github page](https://github.com/RhoInc/safety-results-over-time).
 
 ### To render the Safety Results Over Time chart with default settings using the example data:
 
