@@ -1,3 +1,7 @@
+**Note:** No additional development is currently planned on this package, but the [safetyGraphics](https://github.com/SafetyGraphics/safetyGraphics) package has replaced it (with improvements!) for most purposes and is under active development.
+
+<hr>
+
 # Overview
 
 **safetyexploreR** is an R package built using the HTML Widgets framework.  **safetyexploreR** serves as an interface for Rho's safety explorer suite, a set of tools facilitating the exploration of adverse events, lab and vital sign data.  The underlying tools are built using [Webcharts](http://openresearchsoftware.metajnl.com/articles/10.5334/jors.127/), a JavaScript library based on d3.js.
