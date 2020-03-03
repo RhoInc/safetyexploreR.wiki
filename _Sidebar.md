@@ -16,4 +16,8 @@
 
 [Safety Shift Plot](Safety-Shift-Plot)
 
+**Other**
+
 [Shiny examples](Shiny-examples)
+
+[Documentation](Technical-Documentation-and-Quality-Control)
